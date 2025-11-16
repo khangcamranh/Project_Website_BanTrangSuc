@@ -1,0 +1,27 @@
+﻿@model Project_LapTrinhWeb_BanTrangSuc.Models.Product
+
+@{
+    ViewBag.Title = "Chi Tiết Sản Phẩm";
+}
+
+<h2>Chi tiết sản phẩm</h2>
+<div class="row">
+    <!-- Ảnh sản phẩm -->
+    <div class="col-md-4">
+        <img src="@Model.Image" class="img-fluid w-100" alt="Hoa Hồng Đỏ">
+    </div>
+
+    <!-- Thông tin sản phẩm -->
+    <div class="col-md-8">
+        <h3>Mã Sản Phẩm: @Model.ProductID</h3>
+        <h3>@Model.ProductName</h3>
+        <h4>@String.Format("{0:N0} VND", Model.Price)</h4>
+        <p>
+            @Model.Description
+        </p>
+        <div class="mb-3">
+            <button class="btn btn-success" onclick="alert('Sản phẩm hết hàng')">Mua Ngay</button>
+            <a href="/Product/Index" class="btn btn-outline-secondary">Quay lại</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\views\\shared\\_layoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|solutionrelative:views\\shared\\_layoutpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|d:\\dulieubaitap\\asp.net\\project_laptrinhweb_bantrangsuc\\views\\account\\myprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|solutionrelative:views\\account\\myprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|d:\\dulieubaitap\\asp.net\\project_laptrinhweb_bantrangsuc\\areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|solutionrelative:areas\\admin\\adminarearegistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|solutionrelative:content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|d:\\dulieubaitap\\asp.net\\project_laptrinhweb_bantrangsuc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|d:\\dulieubaitap\\asp.net\\project_laptrinhweb_bantrangsuc\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF361BA-37F8-4DCD-97D8-062DBC76222E}|Project_LapTrinhWeb_BanTrangSuc.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminAreaRegistration.cs",
+              "DocumentMoniker": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\AdminAreaRegistration.cs",
+              "ToolTip": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Areas\\Admin\\AdminAreaRegistration.cs",
+              "RelativeToolTip": "Areas\\Admin\\AdminAreaRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T22:05:34.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyProfile.cshtml",
+              "DocumentMoniker": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Views\\Account\\MyProfile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\MyProfile.cshtml",
+              "ToolTip": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Views\\Account\\MyProfile.cshtml",
+              "RelativeToolTip": "Views\\Account\\MyProfile.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T21:26:06.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T21:02:12.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAAI8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T14:50:19.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:21:37.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAADwv5QAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T10:43:01.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Content\\site.css",
+              "RelativeDocumentMoniker": "Content\\site.css",
+              "ToolTip": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Content\\site.css",
+              "RelativeToolTip": "Content\\site.css",
+              "ViewState": "AgIAAPAEAAAAAAAAAAAtwAoFAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-14T10:39:41.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_LayoutPage.cshtml",
+              "DocumentMoniker": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Views\\Shared\\_LayoutPage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutPage.cshtml",
+              "ToolTip": "D:\\DuLieuBaiTap\\ASP.NET\\Project_LapTrinhWeb_BanTrangSuc\\Views\\Shared\\_LayoutPage.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutPage.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T14:30:37.224Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
