@@ -1,0 +1,240 @@
+﻿@model List<Project_LapTrinhWeb_BanTrangSuc.Models.Product>
+@{
+    ViewBag.Title = "Index";
+}
+@* ================================================
+    * KHỐI 1: HERO BANNER
+    * (Ảnh bìa chính với hiệu ứng WOW)
+    * ================================================ *@
+<div class="container-fluid hero-banner">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6 text-center text-lg-start wow fadeInRight" data-wow-delay="0.1s">
+                <h3 class="hero-subtitle">CHÀO MỪNG ĐẾN VỚI KHANGCA</h3>
+                <h1 class="hero-title">Vẻ Đẹp Vượt Thời Gian</h1>
+                <p class="hero-text mb-4">
+                    Khám phá những thiết kế trang sức tinh xảo, được chế tác từ
+                    các chất liệu cao cấp nhất. Mỗi tác phẩm là một câu chuyện độc bản.
+                </p>
+                <a href="@Url.Action("Index", "Product")" class="btn btn-register-submit">Xem Bộ Sưu Tập</a>
+            </div>
+            <div class="col-lg-6 wow zoomIn" data-wow-delay="0.5s">
+                <img class="img-fluid hero-image" src="~/image/banner.jpg" alt="Trang sức KhangCa">
+            </div>
+        </div>
+    </div>
+</div>
+
+@* ================================================
+    * KHỐI 2: CAM KẾT DỊCH VỤ
+    * (Nằm trên nền trắng, được đẩy lên trên 1 chút)
+    * ================================================ *@
+<div class="container feature-section">
+    <div class="row g-4">
+        <div class="col-lg-4">
+            <div class="feature-box">
+                <div class="feature-icon"><i class="bi bi-gem"></i></div>
+                <h5 class="feature-title">Chất Liệu Cao Cấp</h5>
+                <p class="feature-desc">Cam kết sử dụng Vàng 18K, Bạc 925 và đá quý thiên nhiên được kiểm định.</p>
+            </div>
+        </div>
+        <div class="col-lg-4" >
+            <div class="feature-box">
+                <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+                <h5 class="feature-title">Bảo Hành Trọn Đời</h5>
+                <p class="feature-desc">Chúng tôi cung cấp dịch vụ làm sạch, đánh bóng và sửa chữa miễn phí trọn đời.</p>
+            </div>
+        </div>
+        <div class="col-lg-4" >
+            <div class="feature-box">
+                <div class="feature-icon"><i class="bi bi-box-seam"></i></div>
+                <h5 class="feature-title">Giao Hàng An Toàn</h5>
+                <p class="feature-desc">Đóng gói cao cấp và miễn phí vận chuyển nhanh có bảo hiểm cho mọi đơn hàng.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container section-divider-container">
+    <div class="section-divider"></div>
+</div>
+
+
+@* ================================================
+    * KHỐI 3: DANH MỤC NỔI BẬT (KHỐI MỚI)
+    * (Thiết kế sang trọng để điều hướng)
+    * ================================================ *@
+<div class="container category-highlight-section" >
+    <div class="text-center mx-auto mb-5" style="max-width: 600px;">
+        <h2 class="section-title">Khám Phá Danh Mục</h2>
+        <p class="text-muted">Từ cổ điển đến hiện đại, tìm kiếm phong cách dành riêng cho bạn.</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+            <div class="category-highlight-card">
+                <a href="@Url.Action("Index", "Product", new { id = 3 })">
+                    @* Giả sử ID 3 là Nhẫn *@
+                    <img src="~/image/nhan.jpg" alt="Nhẫn" class="img-fluid" />
+                    <div class="category-highlight-info">
+                        <h4>Nhẫn</h4>
+                        <span>Xem chi tiết</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+            <div class="category-highlight-card">
+                <a href="@Url.Action("Index", "Product", new { id = 2 })">
+                    @* Giả sử ID 2 là Dây chuyền *@
+                    <img src="~/image/daychuyen.jpg" alt="Dây chuyền" class="img-fluid" />
+                    <div class="category-highlight-info">
+                        <h4>Dây chuyền</h4>
+                        <span>Xem chi tiết</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+            <div class="category-highlight-card">
+                <a href="@Url.Action("Index", "Product", new { id = 4 })">
+                    @* Giả sử ID 4 là Vòng tay *@
+                    <img src="~/image/vongtay.jpg" alt="Vòng tay" class="img-fluid" />
+                    <div class="category-highlight-info">
+                        <h4>Vòng tay</h4>
+                        <span>Xem chi tiết</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+            <div class="category-highlight-card">
+                <a href="@Url.Action("Index", "Product", new { id = 1 })">
+                    @* Giả sử ID 1 là Đồng hồ *@
+                    <img src="~/image/dongho.jpg" alt="Đồng hồ" class="img-fluid" />
+                    <div class="category-highlight-info">
+                        <h4>Đồng hồ</h4>
+                        <span>Xem chi tiết</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@* ================================================
+    * KHỐI 4: SẢN PHẨM NỔI BẬT (Carousel)
+    * (Hiển thị Model @foreach)
+    * ================================================ *@
+<div class="container product-carousel-section" >
+    <div class="text-center mx-auto mb-5" style="max-width: 600px;">
+        <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+        <p class="text-muted">Những thiết kế mới nhất, được chế tác tinh xảo dành riêng cho bạn.</p>
+    </div>
+
+    <div class="owl-carousel product-carousel">
+
+        @if (Model != null && Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <div class="product-item-wrapper">
+                    @* Tái sử dụng style .product-card-shop từ site.css *@
+                    <div class="product-card-shop">
+                        <div class="product-img">
+                            <img src="@item.Image" class="img-fluid w-100" alt="@item.ProductName">
+                        </div>
+                        <div class="product-info">
+                            <h4>@item.ProductName</h4>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <p class="price mb-0">@String.Format("{0:N0} VNĐ", item.Price)</p>
+                                <a href="@Url.Action("Detail", "Product", new { id = item.ProductID })" class="btn btn-add-to-cart">
+                                    <i class="bi bi-bag-plus me-2"></i>Xem
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <p class="text-center">Chưa có sản phẩm nổi bật nào.</p>
+        }
+    </div>
+</div>
+
+@* ================================================
+    * KHỐI 5: VỀ CHÚNG TÔI
+    * (Bố cục 50/50 ảnh và chữ)
+    * ================================================ *@
+<div class="container-fluid about-section" >
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6" >
+                <img class="img-fluid rounded about-image" src="~/image/chetac.jpg" alt="Chế tác trang sức">
+            </div>
+            <div class="col-lg-6" >
+                <h3 class="hero-subtitle">VỀ CHÚNG TÔI</h3>
+                <h2 class="section-title mb-4">Chế Tác Bằng Đam Mê</h2>
+                <p class="text-muted mb-4">
+                    Tại KhangCa, chúng tôi tin rằng trang sức không chỉ là phụ kiện, mà là di sản.
+                    Mỗi thiết kế đều được thổi hồn bởi những nghệ nhân tài hoa nhất,
+                    sử dụng các kỹ thuật chế tác truyền thống kết hợp cùng công nghệ hiện đại.
+                </p>
+                <p class="text-muted mb-4">
+                    Cam kết của chúng tôi là mang đến vẻ đẹp vĩnh cửu,
+                    chất lượng vượt trội và một câu chuyện độc đáo trong từng sản phẩm.
+                </p>
+                <a class="btn btn-outline-primary-vibe" href="#">Xem Câu Chuyện</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* ================================================
+    * KHỐI 6: ĐÁNH GIÁ (Testimonial Carousel)
+    * ================================================ *@
+<div class="container-fluid testimonial-section" >
+    <div class="container py-5">
+        <div class="text-center mx-auto mb-5" style="max-width: 600px;">
+            <h2 class="section-title">Khách Hàng Nói Gì</h2>
+        </div>
+
+        <div class="owl-carousel testimonial-carousel">
+            <div class="testimonial-item text-center">
+                <div class="testimonial-card">
+                    <img class="testimonial-img" src="~/image/team-quynh.png" alt="Khách hàng">
+                    <p class="testimonial-text">
+                        "Sản phẩm thực sự tinh xảo, đẹp hơn cả trong ảnh.
+                        Dịch vụ tư vấn rất nhiệt tình. Tôi chắc chắn sẽ quay lại!"
+                    </p>
+                    <h5 class="testimonial-name">Chị Thu Trang</h5>
+                    <span class="testimonial-location">Khách hàng tại TP. HCM</span>
+                </div>
+            </div>
+            <div class="testimonial-item text-center">
+                <div class="testimonial-card">
+                    <img class="testimonial-img" src="~/image/team-nam.png" alt="Khách hàng">
+                    <p class="testimonial-text">
+                        "Tôi đã mua nhẫn cưới ở đây. Vợ tôi rất hài lòng.
+                        Cảm ơn KhangCa đã giúp chúng tôi có một kỷ vật hoàn hảo."
+                    </p>
+                    <h5 class="testimonial-name">Anh Minh Quân</h5>
+                    <span class="testimonial-location">Khách hàng tại Hà Nội</span>
+                </div>
+            </div>
+            <div class="testimonial-item text-center">
+                <div class="testimonial-card">
+                    <img class="testimonial-img" src="~/image/team-khang.png" alt="Khách hàng">
+                    <p class="testimonial-text">
+                        "Chất lượng xứng đáng với giá tiền. Hộp đựng cũng rất sang trọng.
+                        Sẽ tiếp tục ủng hộ shop."
+                    </p>
+                    <h5 class="testimonial-name">Anh Phúc Khang</h5>
+                    <span class="testimonial-location">Khách hàng tại Đà Nẵng</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

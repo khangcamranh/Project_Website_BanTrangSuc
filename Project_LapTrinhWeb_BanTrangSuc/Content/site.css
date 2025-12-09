@@ -1,0 +1,1472 @@
+﻿/* ================================================
+             * Bảng màu và Biến cục bộ (CSS Variables)
+             * ================================================ */
+:root {
+    /* 1. Bảng màu chính (ấm, dịu) */
+    --bg-warm: #f6efe6; /* Nền chính toàn trang */
+    --panel: #fffaf5; /* Nền cho các panel (header, sidebar) fffaf5*/
+    --wood-soft: #eedfc8; /* Màu gỗ nhạt (dùng cho gradient) */
+    --accent-warm: #c89a5a; /* Màu nhấn chính (vàng đồng ấm) */
+    --accent-deep: #9a6f3e; /* Màu nhấn phụ (vàng đồng đậm) */
+    --mint-subtle: #d7efe8; /* Màu nhấn mát (cho nút mini-toggle) */
+    --muted: #586164; /* Màu chữ phụ, icon */
+    --dark-text: #2b2b2b; /* Màu chữ đậm chính */
+    /* 2. Biến cho Layout */
+    --navbar-height: 104px;
+    --footer-height: 220px; /* Chiều cao này có thể cần điều chỉnh vì footer mới lớn hơn */
+}
+
+/* ================================================
+             * Thiết lập cơ bản (Base)
+             * ================================================ */
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background: var(--bg-warm);
+    color: #222;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    line-height: 1.5;
+}
+
+/* ================================================
+             * KHỐI A: HEADER & THANH ĐIỀU HƯỚNG (NAVBAR)
+             * ================================================ */
+.site-header {
+    background: var(--panel);
+    box-shadow: 0 6px 18px rgba(30,30,30,0.04);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.navbar {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    min-height: var(--navbar-height);
+}
+
+.brand-title {
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: var(--dark-text);
+    letter-spacing: 0.2px;
+}
+
+.navbar-nav {
+    flex-wrap: nowrap;
+    gap: 1.5rem;
+}
+
+    .navbar-nav .nav-link {
+        font-size: 1.25rem;
+        color: #364044;
+        padding: .7rem .9rem;
+        transition: color .16s, transform .12s;
+        white-space: nowrap;
+    }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--accent-deep);
+            transform: translateY(-2px);
+        }
+
+/* ================================================
+             * KHỐI B: NÚT GIỎ HÀNG (HEADER)
+             * ================================================ */
+.btn-outline-secondary[aria-label="Giỏ hàng"],
+.btn-outline-secondary[aria-label="Tài khoản"] {
+    border-color: var(--wood-soft);
+    color: var(--muted);
+    transition: all 0.2s ease;
+}
+
+    .btn-outline-secondary[aria-label="Giỏ hàng"]:hover,
+    .btn-outline-secondary[aria-label="Tài khoản"]:hover {
+        background-color: var(--accent-warm);
+        color: #fff;
+        border-color: var(--accent-warm);
+        box-shadow: 0 4px 12px rgba(200, 154, 90, 0.25);
+        transform: translateY(-1px);
+    }
+
+/* ================================================
+             * KHỐI C: THANH TÌM KIẾM (HEADER)
+             * ================================================ */
+.header-search {
+    min-width: 260px;
+    max-width: 520px;
+    margin-left: 1rem;
+}
+
+    .header-search .form-control {
+        border-radius: 999px 0 0 999px;
+        border-right: 0;
+        padding: .6rem .9rem;
+        font-size: 1rem;
+        border-color: var(--wood-soft);
+    }
+
+        .header-search .form-control:focus {
+            border-color: var(--accent-warm);
+            box-shadow: 0 0 0 0.2rem rgba(200,154,90,0.25);
+            outline: none;
+            z-index: 1;
+        }
+
+    .header-search .btn-search {
+        border-radius: 0 999px 999px 0;
+        background: linear-gradient(180deg,var(--accent-warm),var(--accent-deep));
+        color: #fff;
+        border: 0;
+        padding: .55rem .85rem;
+        transition: all .2s ease;
+    }
+
+        .header-search .btn-search:hover {
+            background: linear-gradient(180deg, var(--accent-deep), var(--accent-warm));
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .header-search .btn-search:active {
+            transform: translateY(1px);
+            box-shadow: inset 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+
+/* ================================================
+             * KHỐI E: LAYOUT CHÍNH (MAIN CONTENT)
+             * ================================================ */
+/* .row-main tác dụng giữ chiều cao tối thiểu */
+.row-main {
+    min-height: calc(100vh - var(--navbar-height) - var(--footer-height));
+}
+/* content-main giờ sẽ tự động chiếm full chiều rộng (col-12) */
+main.content-main {
+    padding: 22px 18px;
+}
+
+
+
+/* ================================================
+             * KHỐI G: FOOTER (CHÂN TRANG)
+             * ================================================ */
+
+/* 1. Wrapper chính của Footer */
+footer.site-footer {
+    /* Lấy nền từ vibe của trang, không dùng bg-dark */
+    background: linear-gradient(180deg, var(--panel), var(--bg-warm));
+    /* Màu chữ mặc định trong footer */
+    color: var(--muted);
+    padding-top: 5rem; /* Tăng padding từ mẫu (pt-5) */
+    margin-top: 3rem;
+    border-top: 1px solid rgba(0,0,0,0.04);
+}
+
+/* 2. Style cho thanh trên cùng (Brand, Subscribe, Socials) */
+.footer-top-bar {
+    /* Đường kẻ ngang màu vàng đồng (từ vibe) */
+    border-bottom: 1px solid rgba(200, 154, 90, 0.3);
+}
+
+/* Tên thương hiệu trong footer */
+.site-footer .brand-title {
+    font-weight: 800;
+    font-size: 1.8rem; /* Lớn hơn 1 chút so với header */
+    color: var(--dark-text);
+}
+
+.site-footer .brand-tagline {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-top: -5px;
+}
+
+/* Form đăng ký (Subscribe) */
+.site-footer .subscribe-form .form-control {
+    border-color: var(--wood-soft);
+    border-right: 0;
+}
+
+    .site-footer .subscribe-form .form-control:focus {
+        border-color: var(--accent-warm);
+        box-shadow: 0 0 0 0.2rem rgba(200,154,90,0.25);
+        z-index: 2;
+    }
+/* Nút subscribe - Dùng gradient của vibe trang */
+.site-footer .btn-subscribe {
+    background: linear-gradient(180deg, var(--accent-warm), var(--accent-deep));
+    border: 0;
+    color: #fff;
+    font-weight: 500;
+    transition: all .2s ease;
+}
+
+    .site-footer .btn-subscribe:hover {
+        background: linear-gradient(180deg, var(--accent-deep), var(--accent-warm));
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transform: translateY(-1px);
+    }
+
+/* Nút mạng xã hội (Socials) */
+.site-footer .social-links .btn {
+    border-color: var(--wood-soft);
+    color: var(--muted);
+    transition: all 0.2s ease;
+}
+
+    .site-footer .social-links .btn:hover {
+        background-color: var(--accent-warm);
+        border-color: var(--accent-warm);
+        color: #fff;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(200, 154, 90, 0.25);
+    }
+
+/* 3. Style cho 4 cột nội dung chính */
+
+/* Tiêu đề (Về chúng tôi, Hỗ trợ, v.v.) */
+.site-footer .footer-heading {
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 1.5rem; /* Tăng khoảng cách từ mb-3 */
+}
+
+/* Các đoạn text (p) trong footer-item */
+.site-footer .footer-item p {
+    line-height: 35px; /* Lấy từ template */
+    color: var(--muted);
+}
+
+/* Các link (a) trong footer-item */
+.site-footer .footer-item .btn-link {
+    display: block; /* Giúp link chiếm cả dòng */
+    line-height: 35px; /* Lấy từ template */
+    color: var(--muted);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    .site-footer .footer-item .btn-link:hover {
+        /* Hover sang màu vàng đồng (vibe) */
+        color: var(--accent-deep) !important;
+        letter-spacing: .5px; /* Thêm hiệu ứng nhỏ */
+    }
+
+/* 4. Thanh Copyright ở dưới cùng */
+.copyright-bar {
+    padding-top: 1.5rem;
+    margin-top: 3rem;
+    border-top: 1px solid rgba(0,0,0,0.05); /* Viền mờ */
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+    .copyright-bar a {
+        color: var(--dark-text);
+        font-weight: 500;
+        text-decoration: none;
+    }
+
+        .copyright-bar a:hover {
+            color: var(--accent-deep);
+        }
+
+
+/* ================================================
+             * KHỐI H: HIỆU ỨNG CHUNG (VD: PRODUCT CARD)
+             * ================================================ */
+.product-card img {
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.03);
+    box-shadow: 0 14px 36px rgba(30,30,30,0.07);
+}
+
+/* ================================================
+             * KHỐI I: RESPONSIVE (TABLET & MOBILE)
+             * ================================================ */
+@media (max-width: 991.98px) {
+
+    .navbar-nav {
+        gap: .6rem;
+        align-items: flex-start;
+        padding-top: 1rem;
+    }
+    /* Căn giữa các item footer trên mobile */
+    .footer-top-bar .row > div {
+        text-align: center;
+    }
+
+    .footer-top-bar .social-links {
+        justify-content: center !important;
+    }
+}
+
+
+/* ================================================
+ * KHỐI J: NỘI DUNG TRANG SẢN PHẨM (SHOP)
+ * ================================================ */
+
+/* 1. Header (Hero) của trang con */
+.page-header-shop {
+    /* Nền màu gỗ nhạt, ấm áp, thay vì nền tối */
+    background: linear-gradient(135deg, var(--panel), var(--wood-soft));
+    padding: 3rem 0;
+    text-align: center;
+}
+
+    .page-header-shop h1 {
+        color: var(--dark-text);
+        font-weight: 700;
+        font-size: 2.5rem;
+    }
+
+    /* Breadcrumbs (Thanh điều hướng) */
+    .page-header-shop .breadcrumb {
+        font-size: 1rem;
+    }
+
+    .page-header-shop .breadcrumb-item a {
+        color: var(--muted);
+        text-decoration: none;
+        transition: color .2s ease;
+    }
+
+        .page-header-shop .breadcrumb-item a:hover {
+            color: var(--accent-deep);
+        }
+
+    .page-header-shop .breadcrumb-item.active {
+        color: var(--dark-text);
+        font-weight: 500;
+    }
+
+
+/* 2. Thanh Sắp xếp (Sorting Toolbar) */
+.shop-sorting-select {
+    background: var(--panel);
+    border: 1px solid var(--wood-soft);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    color: var(--muted);
+}
+
+    .shop-sorting-select select {
+        color: var(--dark-text);
+        font-weight: 500;
+    }
+
+        .shop-sorting-select select:focus {
+            box-shadow: none;
+        }
+
+
+
+/* 3. Bộ lọc (Filters Sidebar) - Đã thiết kế lại */
+.shop-filters {
+    background: var(--panel);
+    border: 1px solid var(--wood-soft);
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+/* Style chung cho các khu vực lọc */
+.filter-section {
+    /* Bỏ border-bottom mặc định */
+}
+    /* Bỏ margin/padding cuối cùng nếu không cần */
+    .filter-section:last-child {
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+/* Tiêu đề khu vực lọc */
+.shop-filters .filter-title {
+    color: var(--dark-text);
+    font-weight: 600;
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0;
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+}
+
+.shop-filters .filter-title-icon {
+    color: var(--accent-warm);
+    font-size: 1rem;
+}
+
+/* Danh mục */
+.shop-categories {
+    padding-left: 0; /* Bỏ padding cũ */
+}
+
+    .shop-categories .shop-category-item {
+        margin-bottom: 0; /* Bỏ margin, dùng padding trên link */
+    }
+
+        .shop-categories .shop-category-item a {
+            color: var(--muted);
+            text-decoration: none;
+            transition: all .2s ease;
+            display: flex;
+            align-items: center;
+            font-size: 0.95rem;
+            padding: 0.5rem 0.75rem; /* Tăng vùng click */
+            border-radius: 6px; /* Bo góc nhẹ */
+            margin: 0 -0.75rem; /* Bù trừ padding để link chiếm full width */
+        }
+
+            .shop-categories .shop-category-item a i {
+                font-size: 0.8rem;
+                color: var(--accent-warm);
+                transition: color .2s ease;
+            }
+
+            .shop-categories .shop-category-item a:hover {
+                color: var(--accent-deep);
+                background-color: rgba(238, 223, 200, 0.4); /* Màu --wood-soft mờ khi hover */
+            }
+        /* Style cho mục "Tất cả sản phẩm" */
+        .shop-categories .shop-category-item.all-categories a {
+            font-weight: 500;
+            color: var(--dark-text);
+        }
+
+        /* Style cho mục đang ACTIVE */
+        .shop-categories .shop-category-item.active a {
+            color: var(--accent-deep);
+            font-weight: 600;
+            background-color: rgba(238, 223, 200, 0.6); /* Nền rõ hơn cho active */
+        }
+
+            .shop-categories .shop-category-item.active a i {
+                color: var(--accent-deep); /* Icon cũng đổi màu theo active */
+            }
+
+
+/* Đường kẻ ngăn cách trong danh mục */
+.filter-divider {
+    border-top: 1px solid var(--wood-soft);
+    opacity: 0.6; /* Làm mờ đường kẻ */
+    margin-top: 0.5rem; /* Điều chỉnh khoảng cách */
+    margin-bottom: 0.5rem;
+}
+
+/* Banner ưu đãi */
+.filter-banner {
+    margin-top: 1.5rem; /* Khoảng cách với danh mục */
+    border-top: 1px solid var(--wood-soft); /* Kẻ trên banner */
+    padding-top: 1.5rem;
+}
+
+    .filter-banner img {
+        transition: opacity .3s ease;
+    }
+
+    .filter-banner a:hover img {
+        opacity: 0.85; /* Hiệu ứng mờ nhẹ khi hover banner */
+    }
+
+/* Sản phẩm nổi bật (ĐÃ XÓA CSS) */
+/* .featured-products-list { ... } */
+/* .featured-product-item { ... } */
+
+/* 4. Lưới sản phẩm (Product Grid) */
+.product-card-shop {
+    background: var(--panel);
+    border: 1px solid var(--wood-soft);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    transition: all .3s ease;
+    margin-bottom: 1rem; /* Thêm khoảng cách nếu cần */
+}
+
+    .product-card-shop:hover {
+        box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+        transform: translateY(-5px);
+    }
+
+    .product-card-shop .product-img img {
+        border-radius: 10px 10px 0 0;
+    }
+
+    .product-card-shop .product-info {
+        padding: 1.25rem;
+    }
+
+        /*.product-card-shop .product-info h4 {
+            color: var(--dark-text);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;  
+        }*/
+        .product-card-shop .product-info h4 {
+            color: var(--dark-text);
+            font-weight: 600;
+            font-size: 1.1rem; /* Giữ nguyên cỡ chữ */
+            line-height: 1.4; /* Thêm line-height để tính toán chiều cao */
+            margin-bottom: 0.5rem;
+            /* --- SỬA CHỮA (BƯỚC 4 - Cải tiến) --- */
+            /* Chiều cao cố định cho TỐI ĐA 2 dòng */
+            height: calc(1.1rem * 1.4 * 2);
+            overflow: hidden; /* Ẩn phần text thừa */
+            text-overflow: ellipsis; /* Thêm dấu "..." */
+            display: -webkit-box;
+            -webkit-line-clamp: 2; /* Giới hạn chỉ 2 dòng */
+            -webkit-box-orient: vertical;
+            /* --- KẾT THÚC SỬA CHỮA --- */
+        }
+
+        .product-card-shop .product-info .price {
+            color: var(--accent-deep);
+            font-weight: 700;
+            font-size: 1.15rem;
+        }
+
+/* Nút "Thêm vào giỏ" */
+.btn-add-to-cart {
+    background: transparent;
+    border: 1px solid var(--accent-warm);
+    color: var(--accent-deep);
+    font-weight: 500;
+    border-radius: 50px; /* Bo tròn */
+    padding: 0.4rem 1rem;
+    transition: all .2s ease;
+}
+
+    .btn-add-to-cart:hover {
+        background: var(--accent-warm);
+        color: #fff;
+        box-shadow: 0 4px 10px rgba(200, 154, 90, 0.25);
+    }
+
+
+/* 5. Phân trang (Pagination) */
+.shop-pagination .page-item .page-link {
+    color: var(--muted);
+    border-color: var(--wood-soft);
+    margin: 0 2px;
+    border-radius: 8px;
+}
+
+    .shop-pagination .page-item .page-link:hover {
+        color: var(--dark-text);
+        background-color: var(--panel);
+    }
+
+.shop-pagination .page-item.active .page-link {
+    /* Dùng màu nhấn cho trang hiện tại */
+    background: var(--accent-warm);
+    border-color: var(--accent-warm);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(200, 154, 90, 0.25);
+}
+
+.shop-pagination .page-item.disabled .page-link {
+    border-color: var(--wood-soft);
+}
+
+/* 1. Thiết kế lại Thanh Tìm kiếm (Trong trang Index.cshtml) */
+.shop-search-form .search-input {
+    background-color: var(--panel);
+    border: 1px solid var(--wood-soft);
+    border-radius: 50px; /* Bo tròn hoàn toàn */
+    padding: 0.6rem 1rem; /* Padding vừa phải */
+    padding-right: 3rem; /* Chừa chỗ cho nút button */
+    font-size: 0.95rem;
+    color: var(--dark-text);
+    box-shadow: none; /* Bỏ shadow mặc định */
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+    .shop-search-form .search-input::placeholder {
+        color: var(--muted);
+        opacity: 0.8;
+    }
+
+    .shop-search-form .search-input:focus {
+        border-color: var(--accent-warm);
+        box-shadow: 0 0 0 0.2rem rgba(200, 154, 90, 0.2); /* Shadow nhẹ hơn */
+    }
+
+.shop-search-form .search-button {
+    position: absolute;
+    right: 5px; /* Điều chỉnh vị trí nút */
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: var(--accent-deep); /* Màu icon đậm */
+    padding: 0 0.75rem; /* Padding cho nút */
+    font-size: 1.1rem; /* Cỡ icon */
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+    .shop-search-form .search-button:hover {
+        color: var(--accent-warm); /* Đổi màu icon khi hover */
+    }
+    /* Bỏ outline khi focus vào nút */
+    .shop-search-form .search-button:focus {
+        box-shadow: none;
+    }
+
+/* 2. Tinh chỉnh Dropdown Sắp xếp */
+.shop-sorting-select {
+    /* Giữ nguyên nền, viền, bo góc */
+    /* Thêm padding nhẹ bên trái để label không sát viền */
+    padding-left: 1rem;
+}
+
+    .shop-sorting-select label {
+        white-space: nowrap; /* Không xuống dòng chữ "Sắp xếp:" */
+    }
+
+    .shop-sorting-select select {
+        /* Bỏ giao diện mặc định */
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        /* Thêm mũi tên tùy chỉnh */
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%239a6f3e' class='bi bi-chevron-down' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E"); /* Icon chevron-down màu --accent-deep */
+        background-repeat: no-repeat;
+        background-position: right 0.5rem center; /* Vị trí mũi tên */
+        background-size: 1em; /* Kích thước mũi tên */
+        padding-right: 1.8rem; /* Chừa khoảng trống cho mũi tên */
+        cursor: pointer;
+    }
+        /* Bỏ viền xanh khi focus */
+        .shop-sorting-select select:focus {
+            outline: none;
+            box-shadow: none;
+        }
+
+/* 3. Tinh chỉnh Danh mục (Bỏ đường kẻ <hr>) */
+/* Bỏ đường kẻ đi nếu đã xóa <hr> khỏi HTML */
+.filter-divider {
+    display: none; /* Hoặc xóa hẳn rule này nếu bạn đã xóa <hr> */
+}
+/* Tăng khoảng cách dưới mỗi mục danh mục nếu không dùng <hr> */
+.shop-categories .shop-category-item {
+    margin-bottom: 0.25rem; /* Khoảng cách nhỏ thay cho hr */
+}
+
+
+/* ================================================
+ * KHỐI L: ICON TÙY CHỈNH (CUSTOM ICONS)
+ * ================================================ */
+
+/* 1. Lớp cơ sở cho icon tùy chỉnh */
+.custom-icon {
+    display: inline-block;
+    width: 1.5em;
+    height: 1.5em;
+    vertical-align: -0.125em;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    /* CHÌA KHÓA: Lấy màu chữ (color) làm màu nền cho icon */
+    background-color: currentColor;
+}
+
+/* 2. Định nghĩa từng icon */
+/* (Hãy đảm bảo đường dẫn /Content/icons/... là chính xác!) */
+
+.icon-ring {
+    mask-image: url(/image/ring.svg);
+}
+
+.icon-necklace {
+    mask-image: url(/image/necklace.svg);
+}
+
+.icon-bracelet {
+    mask-image: url(/image/bracelet.svg);
+}
+
+/* Thêm các icon khác nếu cần */
+.icon-clock {
+    mask-image: url(/image/clock.svg);
+}
+
+
+/* ================================================
+ * KHỐI M: TRANG TÀI KHOẢN (ĐĂNG KÝ / ĐĂNG NHẬP)
+ * ================================================ */
+
+/* Lớp bọc ngoài cùng của trang */
+.account-page {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+/* Panel (tấm thẻ) chứa form */
+.account-form-panel {
+    background: var(--panel);
+    border: 1px solid var(--wood-soft);
+    border-radius: 12px;
+    padding: 2.5rem 3rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+}
+
+    /* Style cho checkbox "Ghi nhớ tôi" */
+    .account-form-panel .form-check-input {
+        border-color: var(--wood-soft);
+    }
+
+        .account-form-panel .form-check-input:checked {
+            background-color: var(--accent-warm);
+            border-color: var(--accent-warm);
+        }
+
+        .account-form-panel .form-check-input:focus {
+            box-shadow: 0 0 0 0.2rem rgba(200, 154, 90, 0.25);
+        }
+
+    .account-form-panel .form-check-label {
+        color: var(--muted);
+        font-size: 0.9rem;
+    }
+
+/* Style cho link "Quên mật khẩu?" */
+.forgot-password-link a {
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+    .forgot-password-link a:hover {
+        color: var(--accent-deep);
+        text-decoration: underline;
+    }
+
+/* Tiêu đề (Tạo Tài Khoản / Đăng Nhập) */
+.account-form-panel h1 {
+    color: var(--dark-text);
+    font-weight: 700;
+    font-size: 2.25rem;
+}
+
+/* CSS cho các ô input (TextBoxFor) */
+.account-form-panel .form-control {
+    background-color: #fff; /* Nền trắng rõ ràng */
+    border: 1px solid var(--wood-soft);
+    border-radius: 6px;
+    padding: 0.85rem 1.1rem; /* Tăng padding cho cao hơn */
+    font-size: 1rem;
+    color: var(--dark-text);
+    transition: all .2s ease-in-out;
+}
+
+    /* Hiệu ứng khi click vào ô input */
+    .account-form-panel .form-control:focus {
+        border-color: var(--accent-warm);
+        box-shadow: 0 0 0 0.2rem rgba(200, 154, 90, 0.25);
+        background-color: #fff;
+    }
+
+/* Ẩn Label đi (vì đã dùng placeholder) nhưng vẫn giữ cho trình đọc màn hình */
+.form-label-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+}
+/* Riêng label cho Ngày sinh thì hiện ra */
+.account-form-panel .form-label {
+    color: var(--muted);
+    font-weight: 500;
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+/* CSS cho Nút Đăng Ký */
+.btn-register-submit {
+    /* Dùng gradient màu vàng đồng */
+    background: linear-gradient(180deg, var(--accent-warm), var(--accent-deep));
+    border: 0;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px; /* Bo tròn */
+    transition: all .3s ease;
+    cursor: pointer;
+}
+    /* Hiệu ứng hover cho nút */
+    .btn-register-submit:hover {
+        color: #fff;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(154, 111, 62, 0.3); /* Đổ bóng màu --accent-deep */
+    }
+
+/* Link "Đã có tài khoản?" */
+.account-login-link a {
+    color: var(--accent-deep);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+    .account-login-link a:hover {
+        text-decoration: underline;
+    }
+
+
+/* ================================================
+ * KHỐI N: DROPDOWN TÀI KHOẢN (HEADER)
+ * ================================================ */
+
+/* Style cho nút dropdown khi đã đăng nhập */
+.account-dropdown .dropdown-toggle {
+    display: flex; /* Căn icon và chữ */
+    align-items: center;
+    border-color: var(--wood-soft);
+    transition: all 0.2s ease;
+}
+    .account-dropdown .dropdown-toggle:hover,
+    .account-dropdown .dropdown-toggle:focus {
+        background-color: var(--accent-warm);
+        color: #fff; /* Chữ (tên user) cũng đổi thành màu trắng */
+        border-color: var(--accent-warm);
+        box-shadow: 0 4px 12px rgba(200, 154, 90, 0.25);
+        transform: translateY(-1px);
+    }
+    /* Icon tô màu khi đã login */
+    .account-dropdown .dropdown-toggle i.bi-person-fill {
+        color: var(--accent-deep);
+    }
+    .account-dropdown .dropdown-toggle:hover i.bi-person-fill,
+    .account-dropdown .dropdown-toggle:focus i.bi-person-fill {
+        color: #fff;
+    }
+    /* Tên người dùng bên cạnh icon */
+    .account-dropdown .dropdown-toggle span {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--dark-text);
+        max-width: 150px; /* Ngăn tên quá dài */
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+
+/* Style cho menu thả xuống */
+.account-dropdown .dropdown-menu {
+    background-color: var(--panel); /* Nền màu kem */
+    border: 1px solid var(--wood-soft);
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    padding: 0.5rem 0;
+    margin-top: 0.5rem !important; /* Thêm khoảng cách với nút */
+}
+
+/* Các mục trong menu */
+.account-dropdown .dropdown-item {
+    color: var(--dark-text);
+    padding: 0.6rem 1.25rem;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+    /* Hiệu ứng khi rê chuột vào */
+    .account-dropdown .dropdown-item:hover,
+    .account-dropdown .dropdown-item:focus {
+        background-color: rgba(238, 223, 200, 0.6); /* --wood-soft mờ */
+        color: var(--accent-deep);
+    }
+    /* Icon bên trong menu */
+    .account-dropdown .dropdown-item i {
+        color: var(--muted);
+        transition: color 0.2s ease;
+        width: 1.2em; /* Giữ icon căn thẳng hàng */
+    }
+
+    .account-dropdown .dropdown-item:hover i,
+    .account-dropdown .dropdown-item:focus i {
+        color: var(--accent-deep);
+    }
+
+/* Đường kẻ ngăn cách */
+.account-dropdown .dropdown-divider {
+    border-top-color: var(--wood-soft);
+    opacity: 0.6;
+}
+
+/* Tiêu đề "Xin chào..." */
+.account-dropdown .dropdown-header {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+/* ================================================
+ * KHỐI O: TRANG CHỦ (HOMEPAGE) - ĐÃ THIẾT KẾ LẠI
+ * ================================================ */
+
+/* 0. Import Font (Thêm sự sang trọng) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
+/* 1. Tiêu đề chung */
+.section-title {
+    /* Dùng font serif cho tiêu đề chính */
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: var(--dark-text);
+    font-size: 2.5rem; /* Tăng cỡ chữ */
+}
+
+.hero-subtitle {
+    font-size: 1rem; /* Giảm cỡ chữ phụ */
+    font-weight: 500;
+    color: var(--accent-deep);
+    text-transform: uppercase;
+    letter-spacing: 2px; /* Tăng khoảng cách chữ */
+    margin-bottom: 0.5rem;
+}
+
+/* Đường phân cách sang trọng */
+.section-divider-container {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 0;
+}
+
+.section-divider {
+    width: 100px;
+    height: 1px;
+    background-color: var(--wood-soft);
+}
+
+
+/* 2. Khối Hero Banner */
+.hero-banner {
+    /* Dùng gradient tinh tế thay vì màu trơn */
+    background: linear-gradient(135deg, var(--panel) 70%, var(--bg-warm) 100%);
+    padding: 6rem 0;
+    overflow: hidden;
+}
+
+    .hero-banner .hero-title {
+        font-family: 'Playfair Display', serif; /* Áp dụng font sang trọng */
+        font-size: 3.8rem;
+        font-weight: 700;
+        color: var(--dark-text);
+        line-height: 1.2;
+    }
+
+    .hero-banner .hero-text {
+        font-size: 1.1rem;
+        color: var(--muted);
+        max-width: 90%; /* Giữ cho text không quá dài */
+    }
+
+    .hero-banner .hero-image {
+        /* Hiệu ứng ảnh mờ dần (nếu là PNG trong suốt) */
+        opacity: 0.9;
+        border-radius: 10px; /* Thêm bo góc nhẹ cho ảnh */
+    }
+
+/* 3. Khối Cam kết (Feature) */
+.feature-section {
+    padding: 3rem 2rem; /* Giảm padding trên/dưới, tăng trái/phải */
+    background-color: #fff;
+    border-radius: 12px;
+    margin-top: 5rem; /* Tạo khoảng cách rõ ràng với banner */
+    margin-bottom: 3rem; /* Thêm khoảng cách với khối dưới */
+    box-shadow: 0 20px 50px rgba(0,0,0,0.06);
+}
+
+.feature-box {
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+    /* Thêm hiệu ứng hover sang trọng */
+    .feature-box:hover {
+        background-color: var(--panel);
+        transform: translateY(-5px);
+    }
+
+    .feature-box .feature-icon {
+        font-size: 2.5rem;
+        color: var(--accent-warm);
+        margin-bottom: 1rem;
+        /* Thêm nền cho icon */
+        background-color: var(--panel);
+        width: 70px;
+        height: 70px;
+        line-height: 70px;
+        border-radius: 50%;
+        display: inline-block;
+        transition: all 0.3s ease;
+    }
+
+    .feature-box:hover .feature-icon {
+        background-color: #fff;
+    }
+
+    .feature-box .feature-title {
+        font-weight: 600;
+        color: var(--dark-text);
+    }
+
+    .feature-box .feature-desc {
+        color: var(--muted);
+        font-size: 0.95rem;
+    }
+
+/* 4. Khối Sản phẩm Bán chạy (Product Carousel) */
+.product-carousel-section {
+    padding: 4rem 0 6rem 0; /* Tăng padding dưới */
+    /* Nền cho cả khối */
+    background-color: var(--bg-warm);
+}
+/* Bọc cho mỗi item trong OwlCarousel */
+.product-item-wrapper {
+    padding: 0.5rem;
+}
+/* Style cho nút Next/Prev của OwlCarousel */
+.product-carousel .owl-nav {
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+}
+
+    .product-carousel .owl-nav .owl-prev,
+    .product-carousel .owl-nav .owl-next {
+        width: 45px;
+        height: 45px;
+        background-color: var(--panel) !important;
+        border: 1px solid var(--wood-soft) !important;
+        border-radius: 50% !important;
+        color: var(--accent-deep) !important;
+        font-size: 1.2rem !important;
+        line-height: 45px !important;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        transition: all .2s ease;
+    }
+
+    .product-carousel .owl-nav .owl-prev {
+        margin-left: -25px;
+    }
+
+    .product-carousel .owl-nav .owl-next {
+        margin-right: -25px;
+    }
+
+        .product-carousel .owl-nav .owl-prev:hover,
+        .product-carousel .owl-nav .owl-next:hover {
+            background-color: var(--accent-warm) !important;
+            border-color: var(--accent-warm) !important;
+            color: #fff !important;
+        }
+
+
+/* 5. Khối Về Chúng Tôi */
+.about-section {
+    padding: 6rem 0;
+    background-color: #fff; /* Nền trắng */
+}
+
+.about-image {
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+/* Nút "Xem Câu Chuyện" (style viền) */
+.btn-outline-primary-vibe {
+    color: var(--accent-deep);
+    border: 2px solid var(--accent-warm); /* Viền đậm hơn */
+    font-weight: 600;
+    padding: 0.7rem 1.8rem; /* Nút to hơn */
+    border-radius: 50px;
+    transition: all .3s ease;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+    .btn-outline-primary-vibe:hover {
+        background-color: var(--accent-warm);
+        color: #fff;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(154, 111, 62, 0.3);
+    }
+/* 6. Khối Đánh giá (Testimonial)  */
+.testimonial-section {
+    padding: 6rem 0;
+    background-color: var(--panel); /* Nền màu kem nhạt */
+}
+
+/* Thẻ Card chứa đánh giá */
+.testimonial-card {
+    background-color: #fff; /* Nền thẻ trắng */
+    border: none;
+    border-radius: 16px; /* Bo góc mềm mại */
+
+    padding: 2.5rem; /* Padding đều 4 phía */
+    margin: 0 1rem;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.04);
+}
+    .testimonial-card .testimonial-img {
+        /* Ép kích thước tuyệt đối 70x70 */
+        width: 70px !important;
+        height: 70px !important;
+        border-radius: 50%; /* Bắt buộc tròn */
+        object-fit: cover;
+        margin: 0 auto 1.5rem auto; /* Căn giữa avatar */
+        border: 2px solid var(--accent-warm); /* Viền vàng */
+        background: #fff;
+        box-shadow: 0 5px 15px rgba(154, 111, 62, 0.15);
+    }
+
+
+    /* Font Serif Sang trọng (Text) */
+    .testimonial-card .testimonial-text {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.25rem;
+        font-weight: 500;
+        color: var(--dark-text);
+        line-height: 1.7;
+        margin-bottom: 1.5rem;
+     
+    }
+
+    /* Tên khách hàng */
+    .testimonial-card .testimonial-name {
+        color: var(--accent-deep);
+        font-weight: 700;
+        margin-top: 1.5rem;
+        margin-bottom: 0.25rem;
+    }
+
+    /* Địa điểm (Chữ mờ) */
+    .testimonial-card .testimonial-location {
+        color: var(--muted);
+        font-style: italic;
+        font-size: 0.9rem;
+    }
+
+/* Dots của Carousel (Dạng "Giọt vàng") */
+.testimonial-carousel .owl-dots {
+    margin-top: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.testimonial-carousel .owl-dot {
+    display: inline-block;
+    margin: 0 5px;
+    width: 10px;
+    height: 10px;
+    background-color: var(--wood-soft);
+    border-radius: 50%;
+    transition: all .4s ease;
+}
+
+    .testimonial-carousel .owl-dot.active {
+        background-color: var(--accent-warm);
+        width: 30px; 
+        border-radius: 10px;
+        transform: none;
+    }
+
+/* KHỐI 7: DANH MỤC NỔI BẬT (TRANG CHỦ)*/
+
+.category-highlight-section {
+    padding: 3rem 0; /* Khoảng cách sau dải phân cách */
+    background-color: var(--bg-warm); /* Nền chung */
+}
+
+/* Thẻ (Card) cho mỗi danh mục */
+.category-highlight-card {
+    background-color: var(--panel); /* Nền kem */
+    border: 1px solid var(--wood-soft);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    overflow: hidden; /* Ẩn các góc ảnh bị thừa */
+    transition: all .3s ease;
+}
+
+    /* Thẻ a (link) bao bọc */
+    .category-highlight-card a {
+        text-decoration: none;
+        display: block;
+        position: relative; /* Để định vị text bên trong */
+    }
+
+    /* Hình ảnh danh mục */
+    .category-highlight-card img {
+        width: 100%;
+        /* Đảm bảo ảnh vuông vắn (1:1) */
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        transition: transform .4s ease;
+    }
+
+    /* Thông tin text nằm đè lên ảnh */
+    .category-highlight-card .category-highlight-info {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 1.25rem;
+        /* Nền gradient mờ ảo từ dưới lên */
+        background: linear-gradient(0deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.0) 100%);
+    }
+
+    /* Tên danh mục (Chữ trắng, font sang trọng) */
+    .category-highlight-card h4 {
+        font-family: 'Playfair Display', serif;
+        color: #fff;
+        font-weight: 700;
+        font-size: 1.5rem;
+        margin-bottom: 0.25rem;
+        transition: color .3s ease;
+    }
+
+    /* Link "Xem chi tiết" (Chữ vàng) */
+    .category-highlight-card span {
+        color: var(--accent-warm);
+        font-weight: 500;
+        font-size: 0.9rem;
+        transition: all .3s ease;
+        opacity: 0; /* Ẩn đi lúc bình thường */
+        transform: translateY(10px); /* Ẩn xuống dưới */
+    }
+
+    /* === HIỆU ỨNG HOVER === */
+    .category-highlight-card:hover {
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        transform: translateY(-5px);
+    }
+        /* Zoom ảnh khi hover */
+        .category-highlight-card:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Hiện link "Xem chi tiết" khi hover */
+        .category-highlight-card:hover span {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Đổi màu tên danh mục khi hover */
+        .category-highlight-card:hover h4 {
+            color: var(--accent-warm);
+        }
+
+
+    /* 
+NÚT BACK TO TOP & HOÀN THIỆN SLIDER
+ *  */
+
+/* 1. Style cho Nút Back To Top */
+.back-to-top {
+    position: fixed;
+    display: none; /* Ẩn ban đầu */
+    right: 30px;
+    bottom: 30px;
+    z-index: 99;
+    border-radius: 50px !important; /* Đảm bảo nút tròn */
+}
+
+/* 2. Dùng class .btn-primary-vibe để tạo nút màu vàng đồng */
+/* (Bạn cũng có thể dùng class này cho các nút khác nếu muốn) */
+.btn-primary-vibe {
+    background: linear-gradient(180deg, var(--accent-warm), var(--accent-deep));
+    border: 0;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(154, 111, 62, 0.3);
+    transition: all .3s ease;
+}
+    .btn-primary-vibe:hover {
+        color: #fff;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(154, 111, 62, 0.4);
+    }
+
+/* ================================================
+ * KHỐI P: TRANG CÁ NHÂN (MY PROFILE)
+ * ================================================ */
+
+/* Style cho container chính */
+.my-profile-page .page-header-shop {
+    /* Tái sử dụng style header của trang Sản phẩm */
+    background: none; /* Bỏ nền gradient */
+    padding: 0;
+    margin-bottom: 2rem !important;
+}
+
+    .my-profile-page .page-header-shop h1 {
+        color: var(--dark-text);
+        font-weight: 700;
+        font-size: 2.5rem;
+    }
+
+/* Menu điều hướng bên trái */
+.account-page-sidebar .nav-pills .nav-link {
+    color: var(--dark-text);
+    font-weight: 500;
+    padding: 0.8rem 1.25rem;
+    margin-bottom: 0.5rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+    .account-page-sidebar .nav-pills .nav-link i {
+        width: 1.5em; /* Căn chỉnh icon */
+        color: var(--muted);
+        transition: color 0.2s ease;
+    }
+
+    /* Style khi HOVER */
+    .account-page-sidebar .nav-pills .nav-link:hover {
+        background-color: var(--panel);
+    }
+
+    /* Style khi ACTIVE (đang ở trang đó) */
+    .account-page-sidebar .nav-pills .nav-link.active,
+    .account-page-sidebar .nav-pills .nav-link.active:hover {
+        background-color: var(--accent-deep); /* Nền vàng đồng đậm */
+        color: #fff;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(154, 111, 62, 0.3);
+    }
+
+        .account-page-sidebar .nav-pills .nav-link.active i {
+            color: #fff; /* Icon màu trắng khi active */
+        }
+
+/* Style cho ô input "Chỉ đọc" (readonly/disabled) */
+.account-form-panel .form-control:read-only,
+.account-form-panel .form-control[readonly] {
+    background-color: var(--bg-warm); /* Nền màu xám nhạt */
+    opacity: 0.7;
+    cursor: not-allowed;
+    border-color: var(--wood-soft);
+}
+
+    .account-form-panel .form-control:read-only:focus {
+        box-shadow: none;
+        border-color: var(--wood-soft);
+    }
+
+/* Style cho label (khác với trang Đăng ký) */
+.my-profile-page .account-form-panel .form-label {
+    color: var(--dark-text);
+    font-weight: 500;
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+
+
+
+/* ================================================
+ * KHỐI Q: TRANG CHI TIẾT SẢN PHẨM
+ * ================================================ */
+
+/* Ảnh sản phẩm lớn */
+.product-detail-img-container {
+    border: 1px solid var(--wood-soft);
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 1rem; /* Tạo viền trắng xung quanh ảnh */
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.product-main-img {
+    border-radius: 8px;
+    transition: transform .5s ease;
+}
+
+.product-detail-img-container:hover .product-main-img {
+    transform: scale(1.05); /* Zoom nhẹ khi hover ảnh lớn */
+}
+
+/* Thông tin sản phẩm */
+.product-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: var(--dark-text);
+}
+
+.product-price {
+    color: var(--accent-deep);
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+
+.product-desc {
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Nút tăng giảm số lượng */
+.btn-outline-wood {
+    border-color: var(--wood-soft);
+    color: var(--muted);
+}
+
+    .btn-outline-wood:hover {
+        background-color: var(--accent-warm);
+        border-color: var(--accent-warm);
+        color: #fff;
+    }
+
+.border-wood {
+    border-color: var(--wood-soft);
+}
+
+    .border-wood:focus {
+        border-color: var(--accent-warm);
+        box-shadow: none;
+    }
+
+/* Nút "Thêm vào giỏ" LỚN */
+.btn-add-to-cart-lg {
+    background: linear-gradient(180deg, var(--accent-warm), var(--accent-deep));
+    color: #fff;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all .3s ease;
+}
+
+    .btn-add-to-cart-lg:hover {
+        color: #fff;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(154, 111, 62, 0.3);
+    }
+
+/* Thông tin bổ sung (Meta) */
+.product-meta p {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.text-accent {
+    color: var(--accent-warm);
+}
